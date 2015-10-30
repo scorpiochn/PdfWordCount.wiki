@@ -11,5 +11,6 @@
    * Writable
    * Distributed Cache
    * JobControl
+   * Counters
    * ……
 
